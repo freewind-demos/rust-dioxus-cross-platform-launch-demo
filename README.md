@@ -9,7 +9,7 @@
 ### 环境要求
 
 - Rust 稳定版 + Cargo
-- Dioxus CLI（推荐）
+- **Dioxus 0.7** + **dx CLI 0.7.x**
 - Web：`wasm32-unknown-unknown` 目标
 - Desktop：macOS / Windows / Linux 原生编译环境
 
@@ -45,7 +45,7 @@ cargo check --features desktop
 
 ### 关键概念
 
-Dioxus 0.5+ 统一了启动 API。以前 web/desktop 各用不同 crate 的 launch，现在：
+Dioxus 0.7 统一了启动 API。以前 web/desktop 各用不同 crate 的 launch，现在：
 
 ```rust
 fn main() {
